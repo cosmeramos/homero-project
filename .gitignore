@@ -1,0 +1,19 @@
+# Ambiente Virtual
+venv/
+*.local
+
+# Banco de dados
+db.sqlite3
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de Mídia (Uploads)
+media/
+
+# Arquivos de IDE (VS Code)
+.vscode/
+
+# Arquivos de Sistema
+*.DS_Store
